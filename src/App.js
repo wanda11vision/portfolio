@@ -59,7 +59,7 @@ function App() {
             <div className="project">
               <div className="pd1">
                 <h4>Website using with MUI </h4>
-                <p>Developed a fully functional e-commerce website using with redux.</p>
+                <p>Developed a fully functional website using with Material UI.</p>
                 <a href="https://wanda11vision.github.io/Sayafter">Live Demo</a> 
               </div>
 
