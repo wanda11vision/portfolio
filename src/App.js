@@ -81,11 +81,6 @@ function App() {
                 <a href="https://wanda11vision.github.io/gwens">Live Demo</a> | <a href="https://github.com/wanda11vision/gwens">GitHub</a>
               </div>
 
-              <div className="pd1">
-                <h4>A Service website</h4>
-                <p>Created a website to showcase my skills and projects.</p>
-                <a href="  https://wanda11vision.github.io/spring-project">Live Demo</a> | <a href="https://github.com/wanda11vision/spring-project">GitHub</a>
-              </div>
 
               <div className="pd1">
                 <h4>A Showcase website</h4>
