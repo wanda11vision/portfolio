@@ -1,30 +1,55 @@
 .app {
+  height: 100vh;
+  width: 100%;
   font-family: Arial, sans-serif;
   color: #333;
-  background-color: #f9f9f9;
+  background: linear-gradient(to right, #dbeafe, #ddd6fe);
 }
 
 .navbar {
+  height: 12%;
   display: flex;
-  justify-content: space-between;
-  padding: 1rem 2rem;
+  justify-content: space-around;
+  align-items: center;
   background-color: #fff;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   /* border: 2px solid red; */
 }
-
+.navbar h1{
+    color: rgb(12, 118, 200);
+}
 .n1 a {
   margin-left: 1rem;
   text-decoration: none;
   color: #333;
-  
+}
+
+.main{
+  height: auto;
+  width: 100%;
 }
 
 .pname {
-  text-align: center;
-  padding: 4rem 2rem;
-  background: linear-gradient(to right, #dbeafe, #ddd6fe);
+  border: 2px solid rgba(246, 240, 240, 0.547);
   /* border: 2px solid red; */
+  height: 40vh;
+  width: 100%;
+  background: linear-gradient(to right, #b7d1f4, #e8e6f0);
+}
+
+.pn1 {
+  /* border: 2px solid red; */
+  text-align: center;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;  
+}
+
+.pn1 h1{
+  font-size: 30px;
 }
 
 .pnamebut a {
@@ -44,11 +69,20 @@
   color: #333;
 }
 
-.section {
+
+
+.detail{
+  height: 100%;
+  width: 100%;
+   /* border: 2px solid green; */
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+   background: linear-gradient(to right, #dbeafe, #ddd6fe);
+}
+.sec {
+  width: 60%;
   /* border: 2px solid green; */
-  padding: 2rem;
-  max-width: 60%;
-  margin: auto;
 }
 
 .skills li {
@@ -73,8 +107,29 @@
 }
 
 .footer {
-  text-align: center;
-  padding: 1rem;
+  /* border: 2px solid red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background-color: #eee;
-  margin-top: 2rem;
+  height: 10%;
+  width: 100%;
+}
+
+@media (max-width:600px){
+  .navbar{
+    font-size: 12px;
+  }
+  .pname h1{
+    font-size: 25px;
+  }
+  .pname{
+    font-size: 12px;
+  }
+  .detail{
+    font-size: 12px;
+  }
+  .sec{
+    width: 80%;
+  }
 }
